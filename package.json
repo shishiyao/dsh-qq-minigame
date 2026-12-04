@@ -1,6 +1,6 @@
 {
   "name": "dsh-qq-minigame",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "给 dsh（DeepSeek Harness）的 QQ 群里的小游戏：抽卡、本鱼币、喂饭、好感度、摸头、股票行情与排行榜。QQ group minigames plugin for deepseek harness (OneBot 11).",
   "keywords": [
     "dsh",
@@ -46,5 +46,13 @@
   "dependencies": {
     "schemastery": "^3.18.0",
     "ws": "^8.18.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shishiyao/dsh-qq-minigame.git"
+  },
+  "homepage": "https://github.com/shishiyao/dsh-qq-minigame#readme",
+  "bugs": {
+    "url": "https://github.com/shishiyao/dsh-qq-minigame/issues"
   }
 }
