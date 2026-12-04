@@ -1,0 +1,50 @@
+{
+  "name": "dsh-qq-minigame",
+  "version": "0.1.0",
+  "description": "给 dsh（DeepSeek Harness）的 QQ 群里的小游戏：抽卡、本鱼币、喂饭、好感度、摸头、股票行情与排行榜。QQ group minigames plugin for deepseek harness (OneBot 11).",
+  "keywords": [
+    "dsh",
+    "deepseek",
+    "deepseek-harness",
+    "harness",
+    "onebot",
+    "onebot11",
+    "qq",
+    "qq-bot",
+    "napcat",
+    "minigame",
+    "gacha",
+    "抽卡"
+  ],
+  "private": false,
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "license": "BSD-3-Clause",
+  "engines": {
+    "dsh": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.2.3-0",
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.2",
+    "@deepseek-ai/schemastery": "^3.18.0 || >=3.18.6-alpha.1 <3.19.0-0",
+    "schemastery": "^3.18.0"
+  },
+  "dependencies": {
+    "schemastery": "^3.18.0",
+    "ws": "^8.18.0"
+  }
+}
