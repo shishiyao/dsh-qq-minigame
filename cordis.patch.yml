@@ -1,0 +1,11 @@
+# dsh-qq-minigame cordis.patch.yml
+#
+# package.json 里 `dsh.bundle.patch = "./cordis.patch.yml"`，宿主装完包直接读这个文件挂插件。
+# 必须是「顶层 YAML 数组」，第一层是 insert。
+- insert:
+  - id: dsh-qq-minigame
+    name: 'dsh-qq-minigame'
+    # config:
+    #   onebotWs: ws://127.0.0.1:3000
+    #   onebotToken: ''
+    #   dailyLimit: 5
